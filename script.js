@@ -28,12 +28,23 @@ let myLibrary = [
     }
 ];
 
-function Book(title, author, pages, read) {
-    this.title = title,
-    this.author = author,
-    this.pages = pages
-    this.read = read
+//Swap from object factory to class
+
+class Book {
+    constructor(title, author, pages, read) {
+        this.title = title;
+        this.author = author;
+        this.pages = pages;
+        this.read = read;
+    }
 }
+
+// function Book(title, author, pages, read) {
+//     this.title = title,
+//     this.author = author,
+//     this.pages = pages
+//     this.read = read
+// }
 
 function addBookToLibrary(title, author, pages, read) {
     const book = new Book(title, author, pages, read);
